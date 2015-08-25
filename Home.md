@@ -20,6 +20,7 @@ lite版本使用方法
 lite版本生效可用的命令：
 服务器端：
 ./dtunnel_lite -action="socks5" -local="" -service="199.X.X.X:8000" -xor="123456"
+后面的123456是两边相互连接的密码，随意更改，保持一致
 
 本地客户端：
 ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="199.X.X.X:8000" -xor="123456"
