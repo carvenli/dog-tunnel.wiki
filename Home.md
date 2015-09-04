@@ -6,9 +6,17 @@ Welcome to the dog-tunnel wiki!
 下载对应您系统的dtunnel客户端(win/linux/mac/arm)，服务的一方叫远端，连接的一方叫近端
 远端:
     
-    ./dtunnel -reg name -local :80 -clientkey qwerty. reg:注册服务名,local:监听端口，填socks5则为socks5代理服务，clientkey:默认空，近端访问用的密码
+    ./dtunnel -reg name -local :80 -clientkey qwerty. 
+
+reg:注册服务名,local:监听端口，填socks5则为socks5代理服务，clientkey:默认空，近端访问用的密码
+
 近端:
-    ./dtunnel -link name -local :8888 -clientkey qwerty. link:注册服务名,local:服务端口，用于近端其他应用连接，clientkey:默认空，要和远端一致
+
+    ./dtunnel -link name -local :8888 -clientkey qwerty. 
+
+reg:注册服务名,local:监听端口，填socks5则为socks5代理服务，clientkey:默认空，近端访问用的密码
+
+link:注册服务名,local:服务端口，用于近端其他应用连接，clientkey:默认空，要和远端一致
 
 近端:待出现service start success字样后代表狗洞准备就绪，请连接local指定的端口测试
 注意:对于多公网ip的终端，请用-stun参数指定stun服务器辅助连接，或者用-addip参数手工指定出口ip列表
