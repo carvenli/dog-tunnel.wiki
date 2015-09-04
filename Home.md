@@ -11,9 +11,10 @@ Welcome to the dog-tunnel wiki!
 
 
 
-1111111
+
 ===========
-lite版本使用方法
+
+# lite版本使用方法
 
     下载对应您系统的dtunnel客户端(win/linux/mac/arm),程序需要在狗洞两端运行，服务的一方叫远端，连接的一方叫近端
     远端:./dtunnel -service xxx:1234 -auth abcd -dnscache 10 . service:监听地址, -auth:验证密码，可以为空, -dnscache:dns缓存，分钟数(开启后加速效果显著)
@@ -22,7 +23,8 @@ lite版本使用方法
 
 
 ===========
-lite版本生效可用的命令：
+
+# lite版本生效可用的命令：
 服务器端：
     ./dtunnel_lite -action="socks5" -local="" -service="199.X.X.X:8000" -xor="123456"
     后面的123456是两边相互连接的密码，随意更改，保持一致
