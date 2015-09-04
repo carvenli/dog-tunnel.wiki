@@ -9,11 +9,11 @@ Welcome to the dog-tunnel wiki!
     近端:待出现service start success字样后代表狗洞准备就绪，请连接local指定的端口测试
     注意:对于多公网ip的终端，请用-stun参数指定stun服务器辅助连接，或者用-addip参数手工指定出口ip列表
 
-# lite版本使用方法
+
 
 1111111
 ===========
-3333333333
+lite版本使用方法
 
     下载对应您系统的dtunnel客户端(win/linux/mac/arm),程序需要在狗洞两端运行，服务的一方叫远端，连接的一方叫近端
     远端:./dtunnel -service xxx:1234 -auth abcd -dnscache 10 . service:监听地址, -auth:验证密码，可以为空, -dnscache:dns缓存，分钟数(开启后加速效果显著)
@@ -21,10 +21,16 @@ Welcome to the dog-tunnel wiki!
 
 
 
-# lite版本生效可用的命令：
+===========
+lite版本生效可用的命令：
 服务器端：
     ./dtunnel_lite -action="socks5" -local="" -service="199.X.X.X:8000" -xor="123456"
     后面的123456是两边相互连接的密码，随意更改，保持一致
 
+
+
 本地客户端：
     ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="199.X.X.X:8000" -xor="123456"
+
+
+
