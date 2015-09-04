@@ -19,7 +19,7 @@ reg:注册服务名,local:监听端口，填socks5则为socks5代理服务，cli
 
 link:注册服务名,local:服务端口，用于近端其他应用连接，clientkey:默认空，要和远端一致
 
-近端:待出现service start success字样后代表狗洞准备就绪，请连接local指定的端口测试
+近端:待出现service start success字样后代表dog-tunnel准备就绪，请连接local指定的端口测试
 
 注意:对于多公网ip的终端，请用-stun参数指定stun服务器辅助连接，或者用-addip参数手工指定出口ip列表
 
@@ -52,13 +52,16 @@ service:监听地址, -auth:验证密码，可以为空, -dnscache:dns缓存，�
 
 服务器端：
 
+    ./dtunnel_lite -action="socks5" -local="" -service=":8000" -xor="123456" -tcp -v
     ./dtunnel_lite -action="socks5" -local="" -service="199.X.X.X:8000" -xor="123456"
-    后面的123456是两边相互连接的密码，随意更改，保持一致
 
 
+后面的123456是两边相互连接的密码，随意更改，保持一致
+-tcp这是使用tcp协议，如果不加这个参数，默认采用udp协议，-v是输出运行调试信息
 
 本地客户端：
 
+    ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="199.X.X.X:8000" -xor="123456" -tcp -v
     ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="199.X.X.X:8000" -xor="123456"
 
 
