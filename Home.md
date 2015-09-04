@@ -11,6 +11,8 @@ Welcome to the dog-tunnel wiki!
 
 # lite版本使用方法
 
+
+===========
     下载对应您系统的dtunnel客户端(win/linux/mac/arm),程序需要在狗洞两端运行，服务的一方叫远端，连接的一方叫近端
     远端:./dtunnel -service xxx:1234 -auth abcd -dnscache 10 . service:监听地址, -auth:验证密码，可以为空, -dnscache:dns缓存，分钟数(开启后加速效果显著)
     近端:./dtunnel -service xxx:1234 -local :8888 -auth abcd -encrypt -action ip:port. -service:服务器地址,-local:本地服务地址,-encrypt:是否加密,-action:控制远端行为，socks5表示开启代理服务，ip:port代表端口映射,-auth:密码，可留空，和服务端一致
