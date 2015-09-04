@@ -53,16 +53,17 @@ service:监听地址, -auth:验证密码，可以为空, -dnscache:dns缓存，�
 服务器端：
 
     ./dtunnel_lite -action="socks5" -local="" -service=":8000" -xor="123456" -tcp -v
-    ./dtunnel_lite -action="socks5" -local="" -service="199.X.X.X:8000" -xor="123456"
+    ./dtunnel_lite -action="socks5" -local="" -service=":8000" -xor="123456"
 
 
-后面的123456是两边相互连接的密码，随意更改，保持一致
+后面的123456是两边相互连接的密码，随意更改，保持一致;
+
 -tcp这是使用tcp协议，如果不加这个参数，默认采用udp协议，-v是输出运行调试信息
 
 本地客户端：
 
-    ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="199.X.X.X:8000" -xor="123456" -tcp -v
-    ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="199.X.X.X:8000" -xor="123456"
+    ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="remotehost:8000" -xor="123456" -tcp -v
+    ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="remotehost:8000" -xor="123456"
 
 
 
