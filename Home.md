@@ -63,8 +63,9 @@ service:监听地址, -auth:验证密码，可以为空, -dnscache:dns缓存，�
 本地客户端：
 
     ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="remotehost:8000" -xor="123456" -tcp -v
-    ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="remotehost:8000" -xor="123456" 
--encrypt
+    ./dtunnel_lite -action="socks5" -local="127.0.0.1:1080" -service="remotehost:8000" 
+-xor="123456" -encrypt 
+
 
 
 
